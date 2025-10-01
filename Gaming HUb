@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gaming Zone</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            background: linear-gradient(120deg, #0f2027, #2c5364);
+            color: #fafafa;
+            font-family: 'Orbitron', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            text-align: center;
+            padding: 40px 0 20px 0;
+            background: rgba(22, 53, 81, 0.8);
+        }
+        h1 {
+            font-size: 3em;
+            letter-spacing: 2px;
+            text-shadow: 0 0 16px #0ff, 0 0 8px #fff;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            margin-bottom: 40px;
+        }
+        nav a {
+            color: #00fff7;
+            font-weight: bold;
+            font-size: 1.2em;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ff0099;
+        }
+        .hero {
+            text-align: center;
+            margin: 40px auto;
+        }
+        .hero img {
+            width: 350px;
+            border-radius: 16px;
+            box-shadow: 0 0 32px #00fff7;
+        }
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 32px;
+            margin: 48px 0;
+        }
+        .feature {
+            background: rgba(22,53,81,0.8);
+            border-radius: 16px;
+            padding: 24px;
+            width: 260px;
+            box-shadow: 0 0 24px #ff0099;
+            text-align: center;
+        }
+        .feature h2 {
+            color: #00fff7;
+        }
+        footer {
+            background: #172a3a;
+            text-align: center;
+            color: #aaa;
+            padding: 24px 0;
+            font-size: 1em;
+            margin-top: 48px;
+        }
+        @media (max-width: 700px) {
+            .features { flex-direction: column; align-items: center; }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css?family=Orbitron:700" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Gaming Zone</h1>
+        <nav>
+            <a href="#games">Games</a>
+            <a href="#news">News</a>
+            <a href="#community">Community</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Gaming Hero">
+        <h2>Welcome to the Ultimate Gaming Experience!</h2>
+        <p>Level up your skills, explore new virtual worlds, and connect with gamers worldwide.</p>
+    </section>
+    <section class="features">
+        <div class="feature">
+            <h2>Top Games</h2>
+            <p>Dive into trending games and timeless classics. Find your next obsession!</p>
+        </div>
+        <div class="feature">
+            <h2>Latest News</h2>
+            <p>Stay updated on gaming releases, updates, and eSports events.</p>
+        </div>
+        <div class="feature">
+            <h2>Community</h2>
+            <p>Join tournaments, meet other players, and share tips to become a champion.</p>
+        </div>
+    </section>
+    <footer>
+        &copy; 2025 Gaming Zone — Powered by Passion for Play
+    </footer>
+</body>
+</html>
